@@ -1,0 +1,21 @@
+{
+  "state": {
+    "interviews": [
+      {
+        "id": 11, "job_role": "Yard Planner", "business_function": "Planning",
+        "key_facts": [
+          {"theme": "process", "confidence": "medium", "fact": "Shift rota built manually in Excel each morning"},
+          {"theme": "pain_point", "confidence": "high", "fact": "Double-keying the plan into the warehouse system wastes time"},
+          {"theme": "time_spent", "confidence": "low", "fact": "Maybe an hour or two a day on planning, hard to say"}
+        ]
+      },
+      {
+        "id": 12, "job_role": "Operations Supervisor", "business_function": "Operations",
+        "key_facts": [
+          {"theme": "process", "confidence": "medium", "fact": "Operations re-jig the plan when a vessel slips its ETA"},
+          {"theme": "risk_safety", "confidence": "low", "fact": "Thinks under-manning might be a safety concern but unsure"}
+        ]
+      }
+    ]
+  }
+}

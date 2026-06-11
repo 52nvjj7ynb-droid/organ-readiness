@@ -1,0 +1,62 @@
+{
+  "state": {
+    "interviews": [
+      {
+        "id": 1, "job_role": "Yard Planner", "business_function": "Planning",
+        "key_facts": [
+          {"theme": "process", "confidence": "high", "fact": "Shift rota built manually in Excel each morning before the gang clock in"},
+          {"theme": "process", "confidence": "high", "fact": "Daily resource plan rebuilt by hand in Excel ahead of the morning gang start"},
+          {"theme": "process", "confidence": "medium", "fact": "Planning re-jigs the schedule whenever a vessel slips its ETA"},
+          {"theme": "data_location", "confidence": "high", "fact": "Vessel schedules live in a shared spreadsheet on the network drive"},
+          {"theme": "data_location", "confidence": "high", "fact": "Berth allocation data kept in a spreadsheet on the shared drive"},
+          {"theme": "data_location", "confidence": "medium", "fact": "Tide tables printed and pinned to the planning office wall"},
+          {"theme": "pain_point", "confidence": "high", "fact": "Double-keying the plan into the warehouse system wastes an hour a day"},
+          {"theme": "pain_point", "confidence": "high", "fact": "Re-typing the plan into the warehouse tool burns about an hour every day"},
+          {"theme": "pain_point", "confidence": "medium", "fact": "No single view of who is allocated where across the site"},
+          {"theme": "time_spent", "confidence": "high", "fact": "Roughly two hours a day spent rebuilding the plan"},
+          {"theme": "time_spent", "confidence": "high", "fact": "About two hours daily goes into rebuilding the resource plan by hand"},
+          {"theme": "time_spent", "confidence": "medium", "fact": "Another half hour chasing crews for availability"},
+          {"theme": "business_impact", "confidence": "high", "fact": "A mis-planned gang once idled a vessel for three hours costing demurrage"},
+          {"theme": "business_impact", "confidence": "high", "fact": "An idle vessel from a bad plan cost three hours of demurrage last quarter"},
+          {"theme": "business_impact", "confidence": "medium", "fact": "Late plans push overtime spend up at month end"},
+          {"theme": "risk_safety", "confidence": "high", "fact": "Under-manned shifts create lifting-operation safety exposure"},
+          {"theme": "risk_safety", "confidence": "high", "fact": "Short-staffed shifts raise the LOLER lifting-safety risk on the quay"},
+          {"theme": "risk_safety", "confidence": "medium", "fact": "Fatigue from back-to-back shifts flagged in the last HSE review"},
+          {"theme": "labour_cost", "confidence": "high", "fact": "Overtime is the single biggest controllable labour cost line"},
+          {"theme": "labour_cost", "confidence": "high", "fact": "Controllable labour spend is dominated by the overtime line"},
+          {"theme": "labour_cost", "confidence": "medium", "fact": "Agency cover used when the core gang is short"}
+        ]
+      },
+      {
+        "id": 2, "job_role": "Operations Supervisor", "business_function": "Operations",
+        "key_facts": [
+          {"theme": "process", "confidence": "high", "fact": "Operations rebuild the day plan in Excel before the gang start each morning"},
+          {"theme": "data_location", "confidence": "high", "fact": "Berth allocation kept in the same shared-drive spreadsheet planning uses"},
+          {"theme": "pain_point", "confidence": "high", "fact": "Plan gets re-typed into the warehouse system, wasting about an hour a day"},
+          {"theme": "time_spent", "confidence": "high", "fact": "Two hours a day rebuilding the plan, matching what planning reports"},
+          {"theme": "business_impact", "confidence": "high", "fact": "An idle vessel from a mis-plan cost three hours of demurrage"},
+          {"theme": "risk_safety", "confidence": "high", "fact": "Under-manned shifts create LOLER lifting-operation safety exposure"},
+          {"theme": "labour_cost", "confidence": "high", "fact": "Overtime is the biggest controllable labour cost on the floor"}
+        ]
+      },
+      {
+        "id": 3, "job_role": "HSE Manager", "business_function": "HSE",
+        "key_facts": [
+          {"theme": "risk_safety", "confidence": "high", "fact": "Short-staffed shifts raise lifting-operation safety risk on the quay"}
+        ]
+      },
+      {
+        "id": 4, "job_role": "HR Business Partner", "business_function": "HR / Competence",
+        "key_facts": [
+          {"theme": "labour_cost", "confidence": "medium", "fact": "Agency cover is used when the core gang is short"}
+        ]
+      },
+      {
+        "id": 5, "job_role": "Commercial Manager", "business_function": "Finance / Commercial",
+        "key_facts": [
+          {"theme": "business_impact", "confidence": "high", "fact": "Demurrage from idle vessels is a direct hit to contract margin"}
+        ]
+      }
+    ]
+  }
+}
