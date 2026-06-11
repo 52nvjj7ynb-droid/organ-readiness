@@ -1,0 +1,16 @@
+{
+  "inputs": [
+    {"name": "interviews", "type": "array", "required": true}
+  ],
+  "outputs": [
+    {"name": "overall", "type": "integer"},
+    {"name": "band", "type": "string"},
+    {"name": "band_label", "type": "string"},
+    {"name": "sub_scores", "type": "array"},
+    {"name": "per_theme", "type": "array"},
+    {"name": "role_counts", "type": "object"},
+    {"name": "recommendations", "type": "array"},
+    {"name": "interview_count", "type": "integer"},
+    {"name": "fact_count", "type": "integer"}
+  ]
+}

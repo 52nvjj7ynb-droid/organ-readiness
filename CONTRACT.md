@@ -17,7 +17,7 @@ produces `state.interviews`).
 |-----|------|----------|---------|
 | `interviews` | array | yes | completed interviews, each `{id, job_role, business_function, key_facts:[{theme, confidence, fact}]}` |
 
-### INPUT — `context` (all optional; these are knobs)
+### INPUT — `context` (all optional; these are knobs, **not** ports)
 | key | type | meaning |
 |-----|------|---------|
 | `themes` | array | override the 7 default themes |
@@ -39,10 +39,20 @@ produces `state.interviews`).
 | `fact_count` | integer | total facts scored |
 
 The envelope also carries `rationale` (string) and `self_metric`
-(`{confidence, decision_path, overall, interview_count}`).
+(`{confidence, decision_path, overall, interview_count}`). These are sibling
+keys of `output`, not ports.
 
 ## Purity guarantees
 * No DB, no network, no clock, stdlib-only, deterministic.
 * Fail-safe: malformed / empty `state` returns a **zero / seed-stage** report
   (never a confident-wrong "ready to build"). Every code path emits all nine
   output ports.
+
+## Ports & conformance
+`ports.json` declares the inputs/outputs above, each typed against the
+vocabulary in `types.json`. `check_ports.py` (run in CI) asserts:
+1. `ports.json` parses and has the right shape;
+2. every port type exists in the vocabulary;
+3. `decide()` reads exactly the declared input names from `state`;
+4. `decide()` writes exactly the declared output names under `output`
+   (union across the committed samples + skip/empty paths).

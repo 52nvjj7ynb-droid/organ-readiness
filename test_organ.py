@@ -2,7 +2,8 @@
 
 Covers the headline bands (ready / early / seed), the four sub-scores, the
 recommendation logic, fail-safe behaviour on malformed state, the
-context-override knobs, and the envelope shape.
+context-override knobs, the envelope shape, and the ports-conformance check
+(run as a subprocess so a drift between ports.json and decide() fails CI).
 """
 from __future__ import annotations
 
@@ -179,3 +180,10 @@ def test_cli_runs_on_sample():
     )
     parsed = json.loads(out)
     assert parsed["output"]["band"] == "ready"
+
+
+def test_ports_conformance():
+    subprocess.run(
+        [sys.executable, os.path.join(HERE, "check_ports.py")],
+        check=True,
+    )

@@ -53,4 +53,18 @@ Four transparent sub-scores combine into the headline number:
 It then emits a per-theme chart breakdown, a ranked list of "next best
 interview" recommendations, and a readiness band for the headline colour.
 
-See [`CONTRACT.md`](CONTRACT.md) for the full input/output table.
+## Connection standard
+
+This organ ships a `ports.json` per the orchestrator connection standard. See
+[`CONTRACT.md`](CONTRACT.md) for the full input/output port table. The
+`conformance` workflow shadow-runs the samples, then runs `check_ports.py` and
+the unit tests.
+
+> **Vendored `types.json`.** The standard maps every port to a type from the
+> orchestrator's canonical vocabulary at
+> `Data-Flow-Advisory/orchestrator@feat/drift-gate/types.json`. That ref
+> returned 404 at build time (2026-06-11), so `types.json` here vendors the
+> JSON-primitive subset this organ's ports use (string / integer / number /
+> boolean / object / array), keeping the conformance check self-contained and
+> green. Reconcile against the canonical vocabulary when the orchestrator ref
+> is reachable.
